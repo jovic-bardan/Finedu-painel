@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinEdu - Painel Financeiro</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body class="bg-fin-fundo font-inter">
+    <div class="flex flex-col md:flex-row min-h-screen">
+
+        <aside class="bg-fin-menu text-white p-5 md:w-[260px]">
+    <p class="text-2xl font-bold">Fin<span class="text-fin-logo">Edu</span></p>
+
+    <nav class="my-5 md:my-8">
+        <ul class="flex flex-wrap gap-2 md:flex-col">
+            <li><a href="#" class="block px-4 py-3 rounded-lg bg-fin-menu-ativo text-white">Painel Financeiro</a></li>
+            <li><a href="#" class="block px-4 py-3 rounded-lg text-fin-menu-texto hover:bg-fin-menu-ativo">Despesas</a></li>
+            <li><a href="#" class="block px-4 py-3 rounded-lg text-fin-menu-texto hover:bg-fin-menu-ativo">Receitas</a></li>
+            <li><a href="#" class="block px-4 py-3 rounded-lg text-fin-menu-texto hover:bg-fin-menu-ativo">Orçamento</a></li>
+            <li><a href="#" class="block px-4 py-3 rounded-lg text-fin-menu-texto hover:bg-fin-menu-ativo">Metas</a></li>
+        </ul>
+    </nav>
+</aside>
+        <main class="flex-1 p-5 md:px-6">
+            <h1 class="text-3xl font-bold text-fin-titulo">Painel Financeiro</h1>
+            <p class="text-fin-texto">Acompanhe sua vida financeira em um só lugar.</p>
+
+            <section class="grid grid-cols-1 md:grid-cols-3 gap-4 my-6">
+                <div class="bg-white rounded-lg p-5">
+                    <p class="text-fin-texto">Saldo disponível</p>
+                    <p class="text-3xl font-bold text-fin-titulo my-2">R$ 2.450,00</p>
+                    <p class="text-sm text-fin-texto">Saldo atual</p>
+                </div>
+
+                <div class="bg-white rounded-lg p-5">
+                    <p class="text-fin-texto">Receitas do mês</p>
+                    <p class="text-3xl font-bold text-fin-receita my-2">R$ 3.800,00</p>
+                    <p class="text-sm text-fin-texto">Entradas registradas</p>
+                </div>
+
+                <div class="bg-white rounded-lg p-5">
+                    <p class="text-fin-texto">Despesas do mês</p>
+                    <p class="text-3xl font-bold text-fin-despesa my-2">R$ 1.350,00</p>
+                    <p class="text-sm text-fin-texto">Saídas registradas</p>
+                </div>
+            </section>
+            
+            <section class="bg-white rounded-lg p-5">
+                <div class="flex justify-between items-center mb-4">
+                    <h2 class="text-xl font-semibold text-fin-titulo">Movimentações recentes</h2>
+                    <p class="text-sm text-fin-receita">Últimos registros</p>
+                </div>
+
+                <table class="w-full text-left">
+                    <thead>
+                        <tr class="text-fin-texto">
+                            <th class="py-2">Descrição</th>
+                            <th class="py-2">Categoria</th>
+                            <th class="py-2">Valor</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="py-3 text-fin-titulo">Salário</td>
+                            <td class="py-3 text-fin-texto">Receita</td>
+                            <td class="py-3 text-fin-receita">+ R$ 3.800,00</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3 text-fin-titulo">Supermercado</td>
+                            <td class="py-3 text-fin-texto">Alimentação</td>
+                            <td class="py-3 text-fin-despesa">- R$ 450,00</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3 text-fin-titulo">Conta de luz</td>
+                            <td class="py-3 text-fin-texto">Moradia</td>
+                            <td class="py-3 text-fin-despesa">- R$ 180,00</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3 text-fin-titulo">Internet</td>
+                            <td class="py-3 text-fin-texto">Serviços</td>
+                            <td class="py-3 text-fin-despesa">- R$ 120,00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+
+    </div>
+</body>
+</html>

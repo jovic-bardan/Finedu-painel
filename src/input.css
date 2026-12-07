@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-inter: Inter, sans-serif;
+  --color-fin-menu: #153b50;
+  --color-fin-fundo: #f5f7fa;
+  --color-fin-titulo: #153b50;
+  --color-fin-receita: #168a83;
+  --color-fin-despesa: #dc645d;
+  --color-fin-texto: #64748b;
+  --color-fin-logo: #55d6be;
+  --color-fin-menu-ativo: #28566a;
+  --color-fin-menu-texto: #c6d8e0;
+}
